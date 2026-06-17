@@ -1,0 +1,4 @@
+venv/
+.env
+similarity_check.py
+__pycache__/
