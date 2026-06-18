@@ -1,5 +1,7 @@
 # Semantic Word Grouper
 
+https://loke-semantic-word-grouper.streamlit.app/
+
 A Streamlit application that groups semantically related words using OpenAI embeddings and Agglomerative Clustering.
 
 ## Features
